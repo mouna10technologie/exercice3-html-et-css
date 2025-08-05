@@ -1,0 +1,185 @@
+.shop {
+    display: flex;
+
+margin-bottom: 40px;
+
+}
+
+
+.voiture img {
+    width: 20%;
+    height: 20%;
+padding: 5px;
+
+}
+
+
+.pc img {
+
+    width: 20%;
+    height: 60%;
+    padding:40px;
+    gap: 50%;
+
+}
+
+.moto img {
+
+    width: 20%;
+    height: 30%;
+    padding:30px;
+    gap: 50%;
+
+}
+
+
+p {
+
+}
+
+
+.moto p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.pc p {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.voiture {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/*------------__________________________________________________________---------------------------*/
+
+.shop1 {
+    display: flex;
+
+   border-radius: solid 100PX black;
+    margin-bottom: 90PX;
+}
+
+
+
+
+
+.moto1{
+
+border: solid;
+color: black;
+margin-left:80PX ;
+background-color: aquamarine;
+
+}
+
+.pc1{
+border: solid;
+color: black;
+margin-left:80PX ;
+background-color: cornsilk;
+}
+
+.voiture1{
+border: solid; color: black;
+margin-right: 80PX;
+background-color: darkorchid;
+}
+
+
+
+.moto1 img{
+width:150PX;
+
+margin-left:140PX
+
+
+}
+
+
+.voiture1 img{
+margin-left:40PX;
+width: 150PX;
+}
+
+.pc1 img {
+margin-left: 50PX;
+width: 150PX;
+}
+
+.tete{
+   display: flex;
+   justify-content: space-around;
+background-color: cornflowerblue;
+
+}
+
+
+.logo img{
+    width: 80PX;
+    height: 80PX;
+}
+
+.shop1 p {   text-align: center;
+    padding: 30PX;
+
+
+}
+
+#a{ background-color: brown;
+    margin-left: 60PX;
+   
+
+}
+
+#b{ background-color: beige;
+ margin-left: 60PX;
+}
+
+#c{ background-color: darkcyan;
+margin-left: 60PX;
+}
+
+
+.Box{
+
+border: solid black;
+margin: auto;
+padding: 80PX;
+border-radius: 20PX;
+
+}
+
+
+.conteneur{
+    display: flex;
+}
+  
+.link a{
+
+    text-decoration: none;
+    margin: 10PX;
+}
+
+.link{
+    margin-top: 30px;
+}
+
+#a  img{
+width: 100px;
+object-fit: cover;
+}
+
+#b img{
+    width:150px ;
+
+}
+#c img {
+    width: 250px ;
+
+}
+
+.Box img {
+    width: 200PX;
+    
+   
+}

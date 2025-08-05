@@ -1,0 +1,39 @@
+.box {
+    margin: 10px;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 400px;
+
+}
+
+.globale {
+    display: flex;
+}
+
+
+
+#box1 {
+    border-style: inset;
+background-color:blue ;
+background-image: url("https://th.bing.com/th/id/R.152663b0fffc18f8b70e052f94ee7314?rik=DI%2feaIT86pRuEw&riu=http%3a%2f%2fimg.bidorbuy.co.za%2fimage%2fupload%2fuser_images%2f346%2f598346_100224182410_PF3486-1.jpg&ehk=ISDVRqb%2bCYy%2bzdgQxIFWVTtN0opv47PugVh%2bxFvyDT8%3d&risl=&pid=ImgRaw&r=0");
+        
+}
+
+#box2 {
+    border-style: outset;
+    background-color: red;
+    background-image: url("https://www.kastner-oehler.de/hugo+boss-sakko+slim-fit+%26quot%3Bnobis%26quot%3B-1-768_1024_75-6749459_1.jpg"
+                    );
+
+}
+
+#box3 {
+    border-style: inset;
+    background-color:yellow;
+    background-image: url( "https://s3-eu-west-3.amazonaws.com/drest/wp-content/uploads/2020/05/16091927/chaussures-richelieu-marron-fonc%C3%A9-en-cuir-%C3%A0-lacets-2-1806x2048.jpg");
+}
+
+body {
+    background-image: url(https://www.edenbrothers.com/cdn/shop/files/cosmos-psyche-mix-aly-2.jpg?v=1706111830&width=600);
+    background-size: 100% 
+}

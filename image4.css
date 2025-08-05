@@ -1,0 +1,82 @@
+.box{
+width: 450px;
+height: 450px;
+border-radius: 100%;
+    margin: 20PX;
+background-size: cover;
+background-position: center;
+   background-repeat: no-repeat;
+flex: 0 0 calc(33.33% - 40px);
+ transition: transform 0.5s ease, filter 0.5s ease;
+
+}
+
+.box:hover{
+    transform: scale(1.05);
+    filter: brightness(0.7); 
+}
+
+  
+
+.tout{
+    display: flex;
+    margin: 30px;
+    flex-wrap: wrap;
+
+}
+#a{ background-color: red;
+background-image: url("https://th.bing.com/th/id/R.ff0d0c2b6aefd94a2be51566f973333f?rik=N6TUdFEVOuGMSw&riu=http%3a%2f%2fwww.hawtcelebs.com%2fwp-content%2fuploads%2f2012%2f05%2fJESSICA-ALBA-at-The-2012-Outstanding-Mother-Awards-in-New-York-13.jpg&ehk=EG7FEGDkr2edVvokhkC9U0LrfuPpQ1QjdQ%2bC4duiBZ8%3d&risl=&pid=ImgRaw&r=0");
+}
+
+#b{
+background-color: green;
+background-image: url("https://cdn.britannica.com/38/130638-050-DBCE19EE/Kate-Winslet-2009.jpg");
+}
+
+#c{background-color: blue;
+   background-image: url( "https://th.bing.com/th/id/R.bd6e5a74f8b0b38963904642ff8aa9e7?rik=YX7R9GPlRssl2w&riu=http%3a%2f%2fmedia1.popsugar-assets.com%2ffiles%2f2014%2f04%2f03%2f621%2fn%2f1922153%2fa5a6b2d2c6c6e2db_482064843.xxxlarge_2x%2fi%2fCameron-Diaz.jpg&ehk=PR%2bzcVeFT2Hut2fJ1TLESnLHP3hkxtdkDS%2fl4MOzdlk%3d&risl=&pid=ImgRaw&r=0");
+
+}
+
+#d{
+background-color: blueviolet;
+background-image: url("https://th.bing.com/th/id/R.3e6bec30b7b362bff76e790f4dd7b12c?rik=8ALmWqrqSJ1cTw&riu=http%3a%2f%2fmedia1.popsugar-assets.com%2ffiles%2f2013%2f11%2f07%2f723%2fn%2f1922153%2f25222111afdc2d16_118455247_10.xxxlarge_2x%2fi%2fKate-Moss.jpg&ehk=DFnlJP1yIgajH3%2fojRGm4SYG6qz0DVLLCFxWSUtXa%2fQ%3d&risl=&pid=ImgRaw&r=0");
+}
+
+#e{ background-color: aqua;
+    background-image: url("https://th.bing.com/th/id/R.55ab55dc3c6d7c224af015f01f8de502?rik=dCKsmsGxyI6I9Q&riu=http%3a%2f%2fimages4.fanpop.com%2fimage%2fphotos%2f14800000%2fangelina-jolie-angelina-jolie-14852703-1372-1906.jpg&ehk=qp1E7W4FfGXEW7Go626yw91Km0%2fH79sh%2b2lpylh5HWk%3d&risl=&pid=ImgRaw&r=0");
+
+}
+
+#f{ background-color: red;
+background-image: url("https://th.bing.com/th/id/R.36b32b52d1fa04878d8120b11785a51a?rik=VyxgmLIcrbuy7A&riu=http%3a%2f%2f3.bp.blogspot.com%2f-1zpd2z-nlRA%2fTZSMXJDh2MI%2fAAAAAAAALjQ%2fUkY3ykRFKNI%2fs1600%2fAdriana%2bLima%2b%252528Victoria%2525E2%252580%252599s%2bSecret%2bSwim%2bLaunch%2b2011%252529%2bpart%2b2%2bHQ%2b%2525282%252529.jpg&ehk=NHw%2bXaOHE375p2xxV9Jxap2wyW66rLBa%2bA%2bhMu5t6C0%3d&risl=&pid=ImgRaw&r=0");
+}
+
+#g{
+background-color: green;
+
+background-image: url("https://deadline.com/wp-content/uploads/2022/08/GettyImages-1388109926-e1672530015158.jpg");
+}
+
+#h{background-color: blue;
+    background-image: url("https://marriedceleb.com/uploads/biography/2019/7/25/tom-hanks-1564037323517.jpg");
+
+}
+
+#i{
+background-color: blueviolet;
+
+background-image: url("https://hips.hearstapps.com/hmg-prod/images/gettyimages-645652176.jpg?crop=1xw:1.0xh;center,top&resize=640:*");
+}
+
+#j{ background-color: aqua;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.isbWZLE2oO-eK9r05_UvFwAAAA?cb=iwp2&rs=1&pid=ImgDetMain");
+
+}
+body{
+
+margin: 0;
+padding: 0;
+background-image: url("https://static.vecteezy.com/system/resources/thumbnails/030/432/031/small_2x/white-paper-flowers-background-wedding-decoration-bridal-bouquet-greeting-card-template-copy-space-ai-generative-photo.jpg");
+
+}

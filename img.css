@@ -1,0 +1,38 @@
+.box {
+    margin: 10px;
+
+}
+
+.globale {
+    display: flex;
+
+}
+
+
+img {
+    width: 70px;
+    height: 70PX;
+
+}
+
+
+#box1 {
+    border-style: inset;
+background-color:blue ;
+}
+
+#box2 {
+    border-style: outset;
+    background-color: red;
+}
+
+#box3 {
+    border-style: inset;
+    background-color:yellow;
+
+}
+
+body {
+    background-image: url(https://www.edenbrothers.com/cdn/shop/files/cosmos-psyche-mix-aly-2.jpg?v=1706111830&width=600);
+    background-size: 100%,100%;
+}

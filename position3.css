@@ -1,0 +1,39 @@
+.nav{
+   display: flex;
+   padding: 5px;
+justify-content: space-around;
+
+}
+
+.link{
+margin-top: 30px;
+
+}
+a{
+    margin: 8px;
+}
+
+
+.box1 , .box2 , .box3{
+
+
+
+}
+
+.box1{
+background-image: url("https://cdn.mos.cms.futurecdn.net/j3YCnSiVTNJQNkP9YZCbvV.jpg");
+position: absolute
+
+}
+
+.box2{
+background-image:url("https://th.bing.com/th/id/R.e2cc143ca9f73252dbe01da9292f7a9b?rik=KUYt4MxlgLg4yw&riu=http%3a%2f%2fpophaircuts.com%2fimages%2f2012%2f12%2fMedium-Length-Wavy-Hair-Styles-2013.jpg&ehk=cNRx%2foQSF6RJbiK66zbtyAojAnfeCZeVySQ0z4DXvt4%3d&risl=&pid=ImgRaw&r=0") ;
+position: absolute
+}
+
+.box3{
+
+background-image: ;
+position: absolute;
+
+}

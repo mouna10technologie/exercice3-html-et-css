@@ -1,0 +1,9 @@
+.background {
+    background-color: rgb(255, 0, 0);
+    background-image: url(https://i.pinimg.com/originals/d6/ed/65/d6ed6544ad063363c6d9de90da6ffda2.jpg);
+background-repeat: no-repeat;
+background-position:top;
+background-attachment: fixed;
+background-size: 100%,100%;
+
+}

@@ -1,0 +1,49 @@
+.globale {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+.box {
+    border-style: outset;
+    width: 450PX;
+    height: 450px;
+    margin: 30px;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    color: aliceblue;
+}
+
+
+
+
+#box1 {
+    background-image: url("https://th.bing.com/th/id/R.55ab55dc3c6d7c224af015f01f8de502?rik=dCKsmsGxyI6I9Q&riu=http%3a%2f%2fimages4.fanpop.com%2fimage%2fphotos%2f14800000%2fangelina-jolie-angelina-jolie-14852703-1372-1906.jpg&ehk=qp1E7W4FfGXEW7Go626yw91Km0%2fH79sh%2b2lpylh5HWk%3d&risl=&pid=ImgRaw&r=0");
+
+}
+
+#box2 {
+    background-image: url("https://th.bing.com/th/id/R.36b32b52d1fa04878d8120b11785a51a?rik=VyxgmLIcrbuy7A&riu=http%3a%2f%2f3.bp.blogspot.com%2f-1zpd2z-nlRA%2fTZSMXJDh2MI%2fAAAAAAAALjQ%2fUkY3ykRFKNI%2fs1600%2fAdriana%2bLima%2b%252528Victoria%2525E2%252580%252599s%2bSecret%2bSwim%2bLaunch%2b2011%252529%2bpart%2b2%2bHQ%2b%2525282%252529.jpg&ehk=NHw%2bXaOHE375p2xxV9Jxap2wyW66rLBa%2bA%2bhMu5t6C0%3d&risl=&pid=ImgRaw&r=0");
+}
+
+#box3 {
+    background-image: url("https://deadline.com/wp-content/uploads/2022/08/GettyImages-1388109926-e1672530015158.jpg");
+}
+
+#box4 {
+    background-image: url("https://marriedceleb.com/uploads/biography/2019/7/25/tom-hanks-1564037323517.jpg");
+}
+
+#box5 {
+    background-image: url("https://hips.hearstapps.com/hmg-prod/images/gettyimages-645652176.jpg?crop=1xw:1.0xh;center,top&resize=640:*");
+}
+
+#box6 {
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.isbWZLE2oO-eK9r05_UvFwAAAA?cb=iwp2&rs=1&pid=ImgDetMain");
+}
+
+body {
+
+    background-image: url("https://img.freepik.com/vecteurs-libre/petales-rose-tombant-fond-rose_91128-1191.jpg");
+}
